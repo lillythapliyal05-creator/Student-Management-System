@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Student</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Update Student Details</h2>
+
+    <form method="POST">
+
+        <input
+            type="text"
+            name="student_name"
+            value="{{ student[1] }}"
+            placeholder="Student Name"
+            required
+        >
+
+        <input
+            type="text"
+            name="roll_number"
+            value="{{ student[2] }}"
+            placeholder="Roll Number"
+            required
+        >
+
+        <input
+            type="email"
+            name="email_address"
+            value="{{ student[3] }}"
+            placeholder="Email Address"
+            required
+        >
+
+        <input
+            type="text"
+            name="course_name"
+            value="{{ student[4] }}"
+            placeholder="Course Name"
+            required
+        >
+
+        <button type="submit">Save Changes</button>
+
+    </form>
+
+    <a href="/">Back to Home</a>
+
+</div>
+
+</body>
+</html>
+
