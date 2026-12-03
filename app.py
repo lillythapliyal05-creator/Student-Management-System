@@ -2,10 +2,12 @@
 from flask import Flask, render_template, request, redirect, flash
 import sqlite3
 from pathlib import Path
+import os
+
 
 app = Flask(__name__)
 
-app.secret_key = "student_management_secret_key"
+app.secret_key = os.environ.get("SECRET_KEY")
 
 DB_PATH = Path(__file__).with_name("students.db")
 
